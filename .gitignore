@@ -1,0 +1,44 @@
+# 每轮审计的临时基线（报告保留并进入版本管理）
+.change_audit/baseline.json.gz
+.change_audit/comparisons/
+
+# Python 临时文件
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 通用临时目录
+tmp/
+*.tmp
+*.bak
+*.log
+
+# Keil / ARM 构建产物
+Objects/
+Listings/
+DebugConfig/
+RTE/
+JLinkLog.txt
+JLinkSettings.ini
+*.uvguix
+*.uvguix.*
+*.o
+*.obj
+*.d
+*.dep
+*.crf
+*.lnp
+*.lst
+*.map
+*.axf
+*.elf
+*.hex
+*.bin
+*.htm
+*.build_log.htm
+
+# 编辑器和系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
